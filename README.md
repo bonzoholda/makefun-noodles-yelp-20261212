@@ -11,7 +11,7 @@ the other side of the pot: the third packet this week, eaten straight
 from the saucepan over an assignment due at nine, rebranded by its
 owner as self-care.
 
-> ★★☆☆☆ Third night this week he boils me at 2am, eats from the pot over an assignment due at nine, and calls it self-care. I'm not dinner; I'm a cry for help with seasoning.
+> ★★☆☆☆ Third night this week he boils me at 2am, eats from the pot over an assignment due at nine, and calls it self-care. I'm not dinner; I'm a cry for help with seasoning. See you Thursday.
 
 The turn is the last clause. The review stops complaining about the
 meal and diagnoses it: this was never dinner, it is a cry for help that

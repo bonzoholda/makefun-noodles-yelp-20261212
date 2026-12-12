@@ -9,7 +9,7 @@ import os
 LINE = (
     "★★☆☆☆ Third night this week he boils me at 2am, eats from the pot "
     "over an assignment due at nine, and calls it self-care. I'm not "
-    "dinner; I'm a cry for help with seasoning."
+    "dinner; I'm a cry for help with seasoning. See you Thursday."
 )
 
 
